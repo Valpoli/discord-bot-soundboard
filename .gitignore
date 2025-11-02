@@ -1,0 +1,54 @@
+# Python cache et fichiers temporaires
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+
+# Environnement virtuel
+.venv/
+venv/
+
+# Fichiers d'environnement
+.env
+
+# Ruff cache
+.ruff_cache/
+
+# Logs et bases temporaires
+*.log
+*.sqlite3
+
+# IDE / éditeurs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python packaging
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# mypy
+.mypy_cache/
+
+# pytest
+.pytest_cache/
+
+# Pre-commit
+.pre-commit-config.yaml
+
+# Lock files
+*.lock
+uv.lock
+
+# Autres fichiers générés
+__pycache__/
+*.pyc
